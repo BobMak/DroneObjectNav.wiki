@@ -1,12 +1,13 @@
 Habitat [challenge](https://aihabitat.org/challenge/2020/) ([paper](https://arxiv.org/pdf/2006.13171.pdf))
 
 Current plan:
-Recreate the winner solution form the last year
+Recreate the winner solution from the last year
 Train and deploy in the environment
 Deploy in the real world
 Optimize performance
 
 Last year’s winner for object-nav (what we are implementing):
+
 [Arnold](https://www.youtube.com/watch?v=QNTs6cdxOoU&feature=emb_logo) (active neural slam; this guy transferred his model to the real world)
 Paper [Active Neural Slam](https://arxiv.org/pdf/2004.05155.pdf) ([github](https://github.com/devendrachaplot/Neural-SLAM))
 
